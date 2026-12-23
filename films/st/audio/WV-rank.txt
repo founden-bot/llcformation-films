@@ -1,0 +1,1 @@
+Of the states we could add up in full, 16 cost less in the first year, and 32 cost more.

@@ -6,13 +6,20 @@ on:
 permissions:
   contents: write
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { films: "${{ steps.l.outputs.films }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "films=$(cat films/draw.json)" >> "$GITHUB_OUTPUT"
   film:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
       fail-fast: false
-      matrix:
-        film: [abroad/en, abroad/es, abroad/de, abroad/fr, abroad/it, svc/free, svc/legalzoom, svc/zenbusiness, svc/bizee, svc/tailor-brands, svc/inc-authority, svc/doola, svc/firstbase, svc/stripe-atlas]
+      matrix: { film: "${{ fromJson(needs.plan.outputs.films) }}" }
     steps:
       - uses: actions/checkout@v4
       - name: Tools
@@ -23,8 +30,13 @@ jobs:
       - name: Draw
         run: |
           D="$(dirname ${{ matrix.film }})"; F="$(basename ${{ matrix.film }})"; cd "films/$D"; mkdir -p films out frames thumbs
-          if [ "$D" = svc ]; then python3 tts.py "$F"; fi
-          python3 make.py "$F" && python3 ../stills.py "$D" "$F"
+          if [ "$D" = abroad ] || [ "$D" = svc ]; then
+            if [ "$D" = svc ]; then python3 tts.py "$F"; fi
+            python3 make.py "$F" && python3 ../stills.py "$D" "$F"
+          else
+            export TMPDIR="$GITHUB_WORKSPACE/films"
+            python3 make.py "$F" && ls out/*.mp4 && python3 ../finish.py "$D" "$F"
+          fi
           echo "NAME=$D-$F" >> "$GITHUB_ENV"; echo "OUT=films/$D/out" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         with: { name: "${{ env.NAME }}", path: "${{ env.OUT }}" }

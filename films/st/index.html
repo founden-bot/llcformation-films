@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PS;src:url(fonts/sans.woff2);font-weight:100 900}
+@font-face{font-family:PM;src:url(fonts/mono600.woff2);font-weight:600}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;background:#F6F8F9;font-family:PS,sans-serif;color:#0B1220;-webkit-font-smoothing:antialiased}
+.a{position:absolute}.m{font-family:PM;font-weight:600;letter-spacing:-.02em}
+.brand{position:absolute;display:flex;align-items:center;gap:14px;font-size:29px;font-weight:700;letter-spacing:-.01em}
+.brand img{width:46px;height:46px}.brand i{font-style:normal;color:#0E7490}.brand u{text-decoration:none;color:#C47A1A}
+.k{font-size:33px;font-weight:600;color:#0E7490}
+h1{text-wrap:balance;font-size:132px;line-height:1.02;letter-spacing:-.04em;font-weight:750}
+.lab{font-size:32px;color:#4B626C;font-weight:500}
+.card{background:#fff;border:1.5px solid #D3DDE1;border-radius:32px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:30px;padding:34px 0;border-bottom:1.5px solid #E3EAED;font-size:41px}
+.row b{font-family:PM;font-weight:600;font-size:54px;letter-spacing:-.02em;white-space:nowrap}
+.row b i,.sub b i{font-family:PS;font-style:normal;font-weight:500;font-size:34px;letter-spacing:-.005em;color:#4B626C;margin-left:12px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0 6px}
+.tot span{font-size:46px;font-weight:700}.tot b{font-family:PM;font-weight:600;font-size:96px;color:#0E7490;letter-spacing:-.03em}
+.sub{display:flex;justify-content:space-between;align-items:baseline;font-size:37px;color:#4B626C;padding-top:16px}.x3 .row{padding:23px 0}.x3 .tot{padding:14px 0 0}.x3 .sub{padding-top:10px}.sub b{font-family:PM;font-weight:600;color:#0B1220;font-size:44px;white-space:nowrap}
+.q{font-size:40px;line-height:1.36;font-weight:600;letter-spacing:-.01em;white-space:pre-wrap;overflow-wrap:break-word;text-wrap:pretty}
+.src{font-size:27px;color:#4B626C;margin-top:26px}
+#bar{left:0;bottom:0;height:8px;background:#0E7490}
+</style></head><body><div id="root"></div><script>
+let F,G;const cl=x=>x<0?0:x>1?1:x;const E=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const brand=(s,w)=>`<div class="brand" style="${s}"><img src="icon.svg"${w?' style="filter:brightness(0) invert(1)"':''}><span>LLC${w?'formation.cc':'<i>formation</i><u>.cc</u>'}</span></div>`;
+const usd=n=>'$'+(Number.isInteger(+n.toFixed(2))?Math.round(n).toLocaleString('en-US'):n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}));
+const num=(v,p)=>usd(p<1?Math.round(v*p):v); // counts in whole dollars, ends on the exact figure
+const up=(u,m,d=.45,y=22)=>{const p=E((u-m)/d);return `opacity:${p.toFixed(3)};transform:translateY(${((1-p)*y).toFixed(1)}px)`};
+// everything that moves, as [start, length] inside its part; nothing else changes, so a frame is drawn only while one of these runs
+function moves(s){const m=s.marks||{};const M={hook:[[0,.6],[.25,.9],[s.numAt,.8],[s.afterAt,.5]],f:[[0,.5],[.15,.5],[m.x??99,.5]],y:[[.1,.5]],tot:[[.05,.7],[m.after??99,.5],[m.agent??99,.5]],k:[[0,.45],[.2,.5],[1.3,.5]],rank:[[0,.4],[.15,1.1]],end:[[0,.5],[m.addr??99,.5]]};return M[s.k]}
+function idx(t){let i=F.segs.length-1;while(i>0&&F.segs[i].start>t)i--;return i}
+function keyOf(t){const i=idx(t),s=F.segs[i],u=t-s.start;return i+'|'+moves(s).map(([a,d])=>{const q=u-a;return q<=0?'0':q>=d?'1':q.toFixed(3)}).join('|')+'|'+Math.floor(t/2)}
+function map(u,x,y,k){const p=E((u-.25)/.9);let h='';for(const [n,g] of Object.entries(G))h+=`<path d="${g.d}" fill="${n==F.map?'#0E7490':'#D9E3E7'}" stroke="#F6F8F9" stroke-width="1.3" ${n==F.map?`opacity="${p.toFixed(3)}"`:''}/>`;
+ const b=G[F.map].box,cx=(b[0]+b[2])/2,cy=(b[1]+b[3])/2,r=Math.max(b[2]-b[0],b[3]-b[1]);if(r<62)h+=`<circle cx="${cx}" cy="${cy}" r="${(r/2+13+(1-p)*30).toFixed(1)}" fill="none" stroke="#C47A1A" stroke-width="4" opacity="${p.toFixed(3)}"/>`;
+ return `<svg class="a" style="left:${x}px;top:${y}px" width="${975*k}" height="${610*k}" viewBox="0 0 975 610">${h}</svg>`}
+function outline(x,y,w,h,fill,op){const g=G[F.map],b=g.box,k=Math.min(w/(b[2]-b[0]),h/(b[3]-b[1]));const W=(b[2]-b[0])*k,H=(b[3]-b[1])*k;return `<svg class="a" style="left:${x+(w-W)/2}px;top:${y+(h-H)/2}px;opacity:${op}" width="${W}" height="${H}" viewBox="${b[0]} ${b[1]} ${b[2]-b[0]} ${b[3]-b[1]}"><path d="${g.d}" fill="${fill}"/></svg>`}
+const bar=t=>`<div class="a" id="bar" style="width:${(1920*Math.floor(t/2)*2/F.total).toFixed(0)}px"></div>`;
+const T=x=>x.replace(/\$ (?=\d)/g,'$\u00a0').replace(/\//g,'/\u200b');
+function quote(q,u,m){return `<div class="a card" style="left:1160px;top:190px;width:650px;padding:44px 48px 40px;${up(u,m)}"><div class="k" style="font-size:28px;margin-bottom:24px">${q.head}</div><div class="q" style="font-size:${q.size}px">${q.head[0]=='I'?`“${T(q.text)}”`:T(q.text)}</div><div class="src">${q.host}<br>Read on ${F.read}</div></div>`}
+function seek(t){const i=idx(t),s=F.segs[i],u=t-s.start,m=s.marks||{};let h='';
+ if(s.k=='hook'){const p=E((u-s.numAt)/.8);h=map(u,930,235,1.0)+`<div class="a" style="left:110px;top:205px;width:1000px;${up(u,0,.6)}"><div class="k">What an LLC costs in 2027</div><h1 style="margin-top:18px;font-size:${F.h1}px">${F.title}</h1></div>`
+   +`<div class="a" style="left:110px;top:590px;${up(u,s.numAt,.5)}"><div class="m" style="font-size:150px;line-height:1;color:#0E7490">${F.atLeast?'<span style="font-size:60px">from </span>':''}${num(F.y1,p)}</div><div class="lab" style="margin-top:14px">state fees, first year${F.atLeast?', before the newspaper':''}</div></div>`
+   +(F.afterX>640?`<div class="a" style="left:110px;top:850px;display:flex;align-items:baseline;gap:22px;${up(u,s.afterAt,.5)}"><div class="m" style="font-size:78px;line-height:1">${usd(F.yr)}</div><div class="lab">every year after</div></div>`:`<div class="a" style="left:${F.afterX}px;top:662px;${up(u,s.afterAt,.5)}"><div class="m" style="font-size:78px;line-height:1">${usd(F.yr)}</div><div class="lab" style="margin-top:14px">every year after</div></div>`)+brand('left:110px;top:70px')}
+ else if('f y tot'.split(' ').includes(s.k)){
+   const n='f y tot'.split(' ').indexOf(s.k);const R=(r,o)=>`<div class="row" style="${o}"><span>${r.l}</span><b>${r.v}${r.per?`<i>${r.per}</i>`:''}</b></div>`;
+   let rows=R(F.rows.f,n>0?'':up(u,.15));if(F.rows.x)rows+=n>0?R(F.rows.x,''):u>=m.x?R(F.rows.x,up(u,m.x)):'';if(n>0)rows+=R(F.rows.y,n>1?'':up(u,.1));
+   if(n==2){const p=E((u-.05)/.7);rows+=`<div class="tot" style="${up(u,.05)}"><span>First year${F.atLeast?', before the newspaper':''}</span><b>${num(F.y1,p)}</b></div>`;if(u>=(m.after??99))rows+=`<div class="sub" style="${up(u,m.after)}"><span>Every year after</span><b>${usd(F.yr)}</b></div>`;if(u>=(m.agent??99))rows+=`<div class="sub" style="${up(u,m.agent)}"><span>Registered agent, if needed, from</span><b>${usd(F.agent)}<i>a year</i></b></div>`}
+   h=outline(1160,640,650,370,'#E1E9EC',1)+`<div class="a card${F.rows.x?' x3':''}" style="left:110px;top:${F.rows.x?165:190}px;width:990px;padding:${F.rows.x?'36px 56px 34px':'46px 56px 50px'};${n==0?up(u,0,.5):''}"><div class="k" style="padding-bottom:12px">${F.name} LLC, state fees</div>${rows}</div>`;
+   const q=n==0?F.q.f:F.q.y||F.q.f;const same=n==2||(n==1&&!F.q.y);h+=quote(q,u,same?-9:n==0?.15:.1)+brand('left:110px;top:70px')}
+ else if(s.k=='k'){h=`<div class="a" style="left:0;top:0;width:1920px;height:1080px;background:#0E7490;opacity:${E(u/.45).toFixed(3)}"></div>`+outline(1240,260,560,560,'#fff',(.14*E(u/.45)).toFixed(3))
+   +`<div class="a" style="left:110px;top:300px;width:1360px;color:#fff"><div style="font-size:35px;font-weight:600;opacity:.85">Worth knowing in ${F.name}</div><h1 style="font-size:${F.kh.length>34?100:118}px;margin-top:26px;${up(u,.2,.5,30)}">${F.kh}</h1><div style="font-size:46px;line-height:1.35;margin-top:40px;font-weight:500;max-width:1240px;${up(u,1.3)}">${F.ks}</div></div>`+brand('left:110px;top:70px;color:#fff',1)}
+ else if(s.k=='rank'){const g=E((u-.15)/1.1),n=F.bars.length,W=1700/n;const X=110;let b='';F.bars.forEach(([c,v],j)=>{const H=Math.max(8,v/1000*520)*cl(g*1.6-j/n*.6);const me=c==F.code;b+=`<div class="a" style="left:${(X+j*W).toFixed(1)}px;bottom:190px;width:${(W-9).toFixed(1)}px;height:${H.toFixed(1)}px;border-radius:7px 7px 0 0;background:${me?'#0E7490':'#C9D6DB'}"></div><div class="a m" style="left:${(X+j*W-6).toFixed(1)}px;bottom:152px;width:${(W+3).toFixed(1)}px;text-align:center;font-size:17px;color:${me?'#0E7490':'#71858E'}">${c}</div>`});
+   const j=F.bars.findIndex(x=>x[0]==F.code),v=F.bars[j][1],px=X+j*W+(W-9)/2,ph=Math.max(8,v/1000*520);b+=`<div class="a m" style="left:${(j<9?px-(W-9)/2:px+(W-9)/2-300).toFixed(0)}px;bottom:${(190+ph+14).toFixed(0)}px;width:300px;text-align:${j<9?'left':'right'};font-size:44px;color:#0E7490;opacity:${cl(g*2-1).toFixed(3)}">${usd(v)}</div>`;
+   h=`<div class="a" style="left:110px;top:170px;${up(u,0,.4)}"><h1 style="font-size:84px">${F.rankHead}</h1><div class="lab" style="margin-top:18px">State fees in the first year, lowest to highest${F.atLeast?`. ${F.name} before the newspaper notice`:''}</div></div>`+b+brand('left:110px;top:70px')}
+ else{h=`<div class="a" style="left:110px;top:270px;width:830px;${up(u,0,.5)}"><h1 style="font-size:88px">What each service costs for ${F.name.replace(' ','&nbsp;')}, added&nbsp;up</h1></div><div class="a" style="left:110px;top:700px;${u>=(m.addr??0)?up(u,m.addr??0):'opacity:0'}"><div class="m" style="font-size:${F.short.length>9?46:F.short.length>6?52:58}px;color:#fff;background:#0E7490;border-radius:22px;padding:26px 38px;display:inline-block">llcformation.cc/${F.short}</div></div><div class="a" style="left:110px;top:900px;width:830px;font-size:25px;line-height:1.45;color:#4B626C">State fees read on the state's own pages by ${F.read}. Not a law firm, an accountant or a registered agent.</div>`
+   +`<div class="a" style="left:1010px;top:150px;width:910px;height:930px;border-radius:32px 0 0 0;border:1.5px solid #C9D6DB;border-right:0;border-bottom:0;overflow:hidden;background:#fff;${up(u,0,.5,40)}"><img src="shots/${F.code}.jpg" style="width:910px;display:block"></div>`+brand('left:110px;top:70px')}
+ document.getElementById('root').innerHTML=h+bar(t)}
+function thumb(){const L=F.name.length;document.getElementById('root').innerHTML=`<div class="a" style="left:0;top:0;width:1920px;height:1080px;background:#0E7490"></div>`+outline(1010,150,840,780,'#fff',.17)+`<div class="a" style="left:100px;top:${L>12?110:90}px;color:#fff;width:1500px"><div style="font-size:88px;font-weight:700;letter-spacing:-.02em;opacity:.9">LLC cost, 2027</div><div style="font-size:${L>12?176:L>8?220:270}px;line-height:.98;font-weight:800;letter-spacing:-.045em;margin-top:16px">${F.name}</div></div><div class="a m" style="left:100px;bottom:${70}px;background:#fff;color:#0E7490;border-radius:44px;padding:26px 54px 34px;font-size:${usd(F.y1).length>6?190:236}px;line-height:1">${usd(F.y1)}<span style="font-family:PS;font-size:66px;font-weight:700;letter-spacing:-.01em;color:#0B1220;margin-left:30px">${F.atLeast?'and up, year 1':'first year'}</span></div>`}
+window.boot=async(f)=>{F=f;if(!G)G=await(await fetch('geo.json')).json();await Promise.all([document.fonts.load('600 40px PM'),document.fonts.load('700 40px PS')]);const im=new Image();im.src=`shots/${F.code}.jpg`;await im.decode().catch(()=>0);const ic=new Image();ic.src='icon.svg';await ic.decode();return F.total};
+</script></body></html>
