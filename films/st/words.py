@@ -1,9 +1,9 @@
 # The words of the 51 state cost films. Every figure here is on the state's record (state-fees.data.ts); check.py refuses one that is not.
 # f: how it is formed. fl: its line on screen. x/xl: a second filing. y: each year. yl: its line. k: worth knowing; kh its headline; ks one line under it.
 W={
-"AL":dict(f="Alabama asks for two filings. First you reserve the name, for $25. Then you file a Certificate of Formation with the Secretary of State, for $200.",fl="Certificate of Formation",xl="Name reservation, filed first",
+"AL":dict(f="Alabama asks for two filings. First you reserve the name, for $28. Then you file a Certificate of Formation with the Secretary of State, for $208. Those are the online prices.",fl="Certificate of Formation",xl="Name reservation, filed first",
  y="After that, Alabama asks an LLC for no annual report. And an LLC that would owe only the minimum business privilege tax has no return to file.",yl="Annual report: none",
- k="Do not skip the name reservation. The formation papers need its certificate, so a cost list that says $200 has left $25 out.",kh="Reserve the name first",ks="The $25 reservation comes before the $200 filing."),
+ k="Do not skip the name reservation. The formation papers need its certificate, so a cost list that says $200 has left it out, and the $11 the state's website adds.",kh="Reserve the name first",ks="The $28 reservation comes before the $208 filing."),
 "AK":dict(f="You file Articles of Organization with the state's corporations division. The fee is $250.",fl="Articles of Organization",
  y="Then a report every two years, for $100. That works out at $50 a year. It is due on January 2.",yl="Report every two years, $100",
  k="In the first six months Alaska also wants an Initial Report. It is free, but it has to be filed, and it names the owners.",kh="A free report in the first six months",ks="The Initial Report costs $0 and is filed online."),
@@ -88,8 +88,8 @@ W={
 "NV":dict(f="Nevada takes three payments when you form. $75 for the Articles of Organization, $150 for an Initial List of who runs it, and $200 for a state business license.",fl="Articles of Organization",xl="Initial List of Managers or Members",
  y="And the list and the license come back every year. That is $350 a year, due by the end of the month you formed the LLC.",yl="Annual List $150, business license $200",
  tot="Count one year of the license and the next Annual List, and the first year comes to $575. After that it is $350 a year.", k="The $75 you see in many cost lists is not what you pay. On the day you form, Nevada collects $425: the articles, the first list and the license.",kh="On day one you pay $425, not $75",ks="$75 articles, $150 list, $200 business license."),
-"NH":dict(f="You file a Certificate of Formation with the Secretary of State. It costs $100.",fl="Certificate of Formation",
- y="Every year after that, the annual report costs $100 too. It is due by April 1.",yl="Annual Report",
+"NH":dict(f="You file a Certificate of Formation with the Secretary of State. Online, it costs $102: a $100 fee, plus $2 for paying online.",fl="Certificate of Formation",
+ y="Every year after that, the annual report costs $102 too. It is due by April 1.",yl="Annual Report",
  k="New Hampshire also taxes businesses, but only above a threshold: more than $109,000 of gross income, for the profits tax.",kh="Business tax starts above $109,000",ks="Below it, there is no profits tax return to file."),
 "NJ":dict(f="You file a Certificate of Formation with the Division of Revenue. It costs $100.",fl="Certificate of formation",
  y="Every year after that, the annual report costs $75. It is due by the last day of the month you formed the LLC.",yl="Annual Report",
@@ -121,7 +121,7 @@ W={
 "RI":dict(f="You file Articles of Organization with the Department of State. Online, it costs $156: a $150 fee, plus $6 for filing online.",fl="Articles of Organization",
  y="Every year after that you pay twice: $52.50 for the annual report online, and a minimum tax of $400.",yl="Annual report $52.50, minimum tax $400",
  k="The $400 is owed whether the LLC does any business or not, and it is not reduced for a part year.",kh="$400 a year, even with no business",ks="And not reduced for a part year."),
-"SC":dict(f="You file Articles of Organization with the Secretary of State. The fee is $110.",fl="Articles of Organization",
+"SC":dict(f="You file Articles of Organization with the Secretary of State. Online, it costs $125: a $110 fee, plus $15 for filing online.",fl="Articles of Organization",
  y="And after that, nothing. South Carolina asks an LLC for no annual report.",yl="Annual report: none",
  k="That changes if you elect to be taxed as a corporation, an S corporation included. Then you file a yearly report, with a license fee.",kh="Unless it is taxed as a corporation",ks="Then a yearly report and a license fee apply."),
 "SD":dict(f="You file Articles of Organization with the Secretary of State. It costs $150 online, or $165 on paper.",fl="Articles of Organization, online",

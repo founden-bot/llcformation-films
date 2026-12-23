@@ -11,7 +11,7 @@ assert [len(x) for x in (T1,T2,T3,T4,T5,T6)]==[2,4,4,11,16,12] and sum(map(len,(
 FREE=sorted([c for c in D if yr(c)==0],key=lambda c:D[c]['name']); assert len(FREE)==10 and all(D[c]['row']['complete'] for c in FREE)
 u=lambda c:usd(Y[c])
 assert (T1,T2,T3)==(['MA','CA'],['RI','TN','NV','DE'],['MD','NC','AK','TX']) and T6[-4:]==['AZ','MS','MO','NM'] and all(Y[c]==50 and yr(c)==0 for c in T6[-4:])
-assert (u('RI'),u('TN'),u('WA'),u('MA'))==('$608.50','$600','$270','$1,040') and u('AK')==u('TX')=='$300' and u('IL')==u('AL')=='$225' and u('CO')==u('MI')=='$75' and u('KY')==u('MT')=='$55' and yr('OH')==0
+assert (u('RI'),u('TN'),u('WA'),u('MA'))==('$608.50','$600','$270','$1,040') and u('AK')==u('TX')=='$300' and (u('IL'),u('AL'))==('$225','$236') and u('CO')==u('MI')=='$75' and u('KY')==u('MT')=='$55' and yr('OH')==0
 def m(n):
     a,b=int(n),round((n-int(n))*100); return f"[{usd(n)}|{a if a!=1000 else 'mil'} dólares{f' con {b}' if b else ''}]"
 v=lambda c:m(Y[c])
@@ -20,7 +20,7 @@ SEGS=[
 ('t1',f"Massachusetts es el más caro: {v('MA')} el primer año. Son {m(one('MA'))} para formarla, y {m(yr('MA'))} por su informe anual. Le sigue California, con {v('CA')}, porque allí toda LLC debe un impuesto de {m(800)}, gane lo que gane."),
 ('t2',f"Después hay cuatro estados entre {m(500)} y {m(610)}. Rhode Island, {v('RI')}. Tennessee, {v('TN')}. Nevada, {v('NV')}. Y Delaware, {v('DE')}. Delaware es la sorpresa. Formar la LLC cuesta solo {m(one('DE'))}, pero su impuesto de {m(yr('DE'))} vuelve cada año."),
 ('t3',f"Maryland cuesta {v('MD')}. Carolina del Norte, {v('NC')}. Alaska y Texas, {v('TX')}. En Texas, eso es todo lo que el estado cobra a la mayoría. Con menos de [$2,650,000|dos millones seiscientos cincuenta mil dólares] de ingresos no se paga impuesto de franquicia."),
-('t4',f"Otros once están entre {m(200)} y {m(270)}. Entre ellos, Washington, con {v('WA')}, Florida, con {v('FL')}, e Illinois y Alabama, con {v('IL')}."),
+('t4',f"Otros once están entre {m(200)} y {m(270)}. Entre ellos, Washington, con {v('WA')}, Florida, con {v('FL')}, Alabama, con {v('AL')}, e Illinois, con {v('IL')}."),
 ('t5',f"Dieciséis están entre {m(100)} y {m(200)}. Georgia cuesta {v('GA')}. Wyoming, {v('WY')}. Virginia, {v('VA')}. Y Pensilvania, {v('PA')}."),
 ('t6',f"Y doce cuestan menos de {m(100)}. Ohio, {v('OH')}. Colorado y Míchigan, {v('CO')}. Kentucky y Montana, {v('KY')}. Los cuatro más baratos, con {m(50)}, son Arizona, Misisipi, Misuri y Nuevo México. Ninguno de los cuatro cobra una tasa anual."),
 ('news',f"Dos estados no se pueden sumar. Nueva York empieza en {v('NY')}, y Nebraska en {v('NE')}. Pero los dos obligan a la LLC nueva a publicar un aviso en un periódico, y el precio lo pone el periódico."),
