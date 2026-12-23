@@ -4,6 +4,8 @@ from plan import *
 from tts import spoken,FF
 import datetime
 os.makedirs(T+'/films',exist_ok=True)
+# where a card's figure stands on two of the state's pages, or on its filing site, that is what the card names
+HOSTS={('SC','f'):'scstatehouse.gov and scdgs.sc.gov',('AL','f'):'alabamainteractive.org/sos'}
 HOST=lambda u:(u.split('/')[2] if u else '').replace('www.','')
 def clean(q):
     q=re.sub(r'[\u200b]','',q).replace('\xa0',' '); q=re.sub(r'\.{4,}|(?:\. ){4,}',' … ',q); q=re.sub(r'\s*\|\s*',' · ',q.strip().strip('|')); q=re.sub(r'\s+',' ',q).strip(' ·')
@@ -14,7 +16,7 @@ LIST={('SC','f'):'Articles of Organization: $110. Electronic Records Access char
 NONE={('NM','y'),('OH','y')}
 CUT[('NV','y')]='In addition, you must pay the $200.00 State Business License fee.'
 def quoteof(c,k,fee,label):
-    raw=fee.get('quote'); lst=lambda x:dict(head='What the state lists',text=x,host=HOST(fee.get('url')))
+    raw=fee.get('quote'); lst=lambda x:dict(head='What the state lists',text=x,host=HOSTS.get((c,k)) or HOST(fee.get('url')))
     if (c,k) in LIST: return lst(LIST[(c,k)])
     if (c,k)==('NV','y'): return dict(head="In the state's own words",text=CUT[(c,k)],host=HOST(fee['url']))
     if raw and fee.get('usd') and '$' not in raw: return lst(f"{label}: {usd(fee['usd'])}")
