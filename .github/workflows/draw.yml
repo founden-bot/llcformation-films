@@ -1,0 +1,43 @@
+name: draw
+on:
+  push:
+    paths: ["films/**", ".github/workflows/draw.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        film: [abroad/en, abroad/es, abroad/de, abroad/fr, abroad/it, svc/free, svc/legalzoom, svc/zenbusiness, svc/bizee, svc/tailor-brands, svc/inc-authority, svc/doola, svc/firstbase, svc/stripe-atlas]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          cd films/ff && npm install --no-audit --no-fund && npx playwright-core install --with-deps chromium-headless-shell
+          python3 -m pip install --quiet --break-system-packages pillow
+          echo "CHROME=$(find ~/.cache/ms-playwright -type f \( -name chrome-headless-shell -o -name headless_shell \) | head -1)" >> "$GITHUB_ENV"
+      - name: Draw
+        run: |
+          D="$(dirname ${{ matrix.film }})"; F="$(basename ${{ matrix.film }})"; cd "films/$D"; mkdir -p films out frames thumbs
+          if [ "$D" = svc ]; then python3 tts.py "$F"; fi
+          python3 make.py "$F" && python3 ../stills.py "$D" "$F"
+          echo "NAME=$D-$F" >> "$GITHUB_ENV"; echo "OUT=films/$D/out" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ env.NAME }}", path: "${{ env.OUT }}" }
+  release:
+    needs: film
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: all, merge-multiple: true }
+      - run: |
+          cd all && ls -la && python3 -c "
+          import glob,hashlib,json,os
+          json.dump({f:dict(sha256=hashlib.sha256(open(f,'rb').read()).hexdigest(),bytes=os.path.getsize(f)) for f in sorted(glob.glob('*'))},open('sums.json','w'),indent=1)"
+          gh release create "films-${{ github.run_number }}" * --repo "$GITHUB_REPOSITORY" --title "Films, build ${{ github.run_number }}" --notes "Every film with its captions, cover and a sheet of stills."
+        env: { GH_TOKEN: "${{ github.token }}" }
