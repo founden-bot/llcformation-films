@@ -10,7 +10,7 @@ nm=lambda c:'Washington, D.C.' if c=='DC' else D[c]['name']
 R=lambda L:[[nm(c),usd(Y[c])] for c in L]
 X=dict(
  t1=dict(tier=0,on=T1,kick='LLC state fees, first year',head='$900 and up',rows=R(T1),note='Reports due every two years are counted at half.',noteAt=3.0),
- t2=dict(tier=1,on=T2,kick='LLC state fees, first year',head='$500 to $610',rows=R(T2)),
+ t2=dict(tier=1,on=T2,kick='LLC state fees, first year',head='$500 to $700',rows=R(T2)),
  t3=dict(tier=2,on=T3,kick='LLC state fees, first year',head='$300 to $400',rows=R(T3)),
  t4=dict(tier=3,on=T4,kick='LLC state fees, first year',head='$200 to $270',rows=R(T4)),
  t5=dict(tier=4,on=T5,kick='LLC state fees, first year',head='$100 to $195',rows=R(T5)),

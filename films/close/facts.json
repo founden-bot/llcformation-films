@@ -1,0 +1,1217 @@
+{
+ "fees": [
+  {
+   "code": "CA",
+   "name": "California",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 810
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 80
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 60
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 0
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 300
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 20
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "usd": 0,
+   "whole": 0,
+   "yearly": 18
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "usd": 5,
+   "whole": 5,
+   "yearly": 150
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "usd": 5,
+   "whole": 5,
+   "yearly": 75
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "usd": 5,
+   "whole": 5,
+   "yearly": 15
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "usd": 10,
+   "whole": 10,
+   "yearly": 25
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "usd": 10,
+   "whole": 10,
+   "yearly": 25
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "usd": 10,
+   "whole": 10,
+   "yearly": 55
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "usd": 10,
+   "whole": 15,
+   "yearly": 0
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "usd": 20,
+   "whole": 20,
+   "yearly": 15.5
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "usd": 20,
+   "whole": 20,
+   "yearly": 50
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "usd": 20,
+   "whole": 20,
+   "yearly": 400
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "usd": 20,
+   "whole": 20,
+   "yearly": 45
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "usd": 0,
+   "whole": 20,
+   "yearly": 70
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "usd": 20,
+   "whole": 20,
+   "yearly": 25
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 50
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 138.75
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 12.5
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 0
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 50
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "usd": 25,
+   "whole": 25,
+   "yearly": 26
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "usd": 30,
+   "whole": 30,
+   "yearly": 45
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "usd": 30,
+   "whole": 30,
+   "yearly": 200
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "usd": 35,
+   "whole": 35,
+   "yearly": 0
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "usd": 35,
+   "whole": 37,
+   "yearly": 102
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "usd": 40,
+   "whole": 40,
+   "yearly": 15
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "usd": 40,
+   "whole": 40,
+   "yearly": 0
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "usd": 50,
+   "whole": 50,
+   "yearly": 0
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "usd": 25,
+   "whole": 50,
+   "yearly": 0
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "usd": 25,
+   "whole": 50,
+   "yearly": 15
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "usd": 50,
+   "whole": 50,
+   "yearly": 0
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "usd": 50,
+   "whole": 50,
+   "yearly": 25
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "usd": 50,
+   "whole": 52.5,
+   "yearly": 452.5
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "usd": 55,
+   "whole": 55,
+   "yearly": 0
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "usd": 60,
+   "whole": 60,
+   "yearly": 4.5
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "usd": 60,
+   "whole": 60,
+   "yearly": 60
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "usd": 70,
+   "whole": 70,
+   "yearly": 7
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "usd": 75,
+   "whole": 75,
+   "yearly": 85
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "usd": 100,
+   "whole": 100,
+   "yearly": 0
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "usd": 100,
+   "whole": 100,
+   "yearly": 350
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "usd": 100,
+   "whole": 100,
+   "yearly": 75
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "usd": 100,
+   "whole": 100,
+   "yearly": 100
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "usd": 100,
+   "whole": 110,
+   "yearly": 520
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "usd": 125,
+   "whole": 125,
+   "yearly": 35
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "usd": 45,
+   "whole": 195,
+   "yearly": 150
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "usd": 220,
+   "whole": 220,
+   "yearly": 400
+  }
+ ],
+ "stats": {
+  "count": 51,
+  "low": 0,
+  "lowStates": [
+   "California",
+   "Connecticut",
+   "Georgia",
+   "Idaho",
+   "Maryland",
+   "Montana",
+   "Utah"
+  ],
+  "high": 220,
+  "highStates": [
+   "Delaware"
+  ],
+  "median": 25
+ },
+ "rules": {
+  "AK": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Alaska sends the form back while the LLC's two-yearly report is late, so file that first. The person who signs has to be one its record already names.",
+     "quote": "This form will not be filed if the official signing this form does not match an official on record for this entity, and/or if your entity’s biennial report is not current.",
+     "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-490.pdf",
+     "readOn": "2026-12-13"
+    }
+   ],
+   "first": "paid"
+  },
+  "AL": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Alabama’s business privilege tax starts again every January until the LLC is dissolved.",
+     "quote": "the business privilege tax accrues at the beginning of each year until the entity is withdrawn or dissolved",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Business-How_to_Close_a_Business_for_Business_Privilege_Tax_Purposes.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "An LLC whose tax comes to $100 or less files no return for it.",
+     "quote": "entities whose calculated Business Privilege Tax (BPT) is $100 or less will be exempt from filing a BPT return.",
+     "url": "https://www.revenue.alabama.gov/faqs/how-do-i-withdraw-or-dissolve-my-business/",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Any of its taxes still open on the closing day have to be paid.",
+     "quote": "Any delinquent tax or accrued liability with the Department of Revenue as of that date must be paid.",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Business-How_to_Close_a_Business_for_Business_Privilege_Tax_Purposes.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "AR": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Arkansas takes the form ($45) together with the last franchise tax report ($150).",
+     "quote": "Final Franchise Tax Report (Must be submitted with form LL-04, Statement of Dissolution) | | $150.00",
+     "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc"
+    }
+   ],
+   "first": "paper"
+  },
+  "AZ": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Arizona takes the closing only once everything the LLC had is paid out and shared out.",
+     "quote": "The statute does not allow for the filing of articles of termination unless all property and assets of the LLC have been distributed.",
+     "url": "https://azcc.gov/docs/default-source/corps-files/instructions/l031i-instructions-articles-of-termination.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Once Arizona has approved it, it cannot be undone.",
+     "quote": "If the Articles of Termination have been approved for filing by the Arizona Corporation Commission, then the termination cannot be revoked.",
+     "url": "https://azcc.gov/docs/default-source/corps-files/instructions/l031i-instructions-articles-of-termination.pdf",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "CA": {
+   "switch": [
+    {
+     "say": "In California the change goes on the Statement of Information, which is free between the two-yearly ones and $20 when one is due.",
+     "quote": "No Fee A Statement of Information is No Fee Statement submitted after the initial or required filing requirements have been met to update information including changes to the agent for service of process.",
+     "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-12.pdf"
+    }
+   ],
+   "close": [
+    {
+     "say": "You file Form LLC-4/7, and Form LLC-3 with it unless every member voted to close.",
+     "quote": "In order to cancel an LLC, the LLC must file Form LLC-4/7, Limited Liability Company Certificate of Cancellation, with SOS. The SOS also requires a domestic LLC to file Form LLC-3, Certificate of Dissolution, unless the dissolution is made by vote of all the members.",
+     "url": "https://www.ftb.ca.gov/forms/misc/3556.html"
+    },
+    {
+     "say": "Formed within the last twelve months, never did any business and without debts? The short Form LLC-4/8 will do instead.",
+     "quote": "The LLC has not conducted any business from the time of the filing of the Articles of Organization",
+     "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf"
+    },
+    {
+     "say": "Stop doing business there by the end of December and the next year’s $800 is not owed, if three more things are done: this year’s $800 is paid, the last California return is in on time and marked final, and Form LLC-4/7 is filed within 12 months of that return.",
+     "quote": "Files a timely final California tax return with us; Pays the $800 annual tax for the tax year of the final tax return; Conducts no business in California after the last day of the tax year for which the final return was filed; and Files Form LLC-4/7, Limited Liability Company Certificate of Cancellation, with the SOS within 12 months of the filing date of its final tax return.",
+     "url": "https://www.ftb.ca.gov/forms/misc/3556.html"
+    }
+   ]
+  },
+  "CO": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Colorado takes the closing online only.",
+     "quote": "A dissolution/withdrawal must be filed electronically through our website.",
+     "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "CT": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Connecticut asks a closing LLC for none of its yearly reports that are due.",
+     "quote": "If you file a dissolution or withdrawal, you are not required to file any annual reports that are due.",
+     "url": "https://business.ct.gov/knowledge-base/articles/no-final-annual-report-necessary"
+    }
+   ]
+  },
+  "DC": {
+   "switch": [],
+   "close": [
+    {
+     "say": "DC needs one paper, the statement of dissolution. The statement of termination after it is your choice.",
+     "quote": "Deliver to the Mayor for filing a statement of dissolution stating the name of the company and that the company is dissolved; and (2) May:",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.02",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "DE": {
+   "switch": [
+    {
+     "say": "Delaware files nothing for an LLC that has failed to pay its yearly tax.",
+     "quote": "The Secretary of State shall not accept for filing any certificate (except a certificate of resignation of a registered agent when a successor registered agent is not being appointed and certificates of amendment of certificate of division as required by § 18-217(h)(6) of this title) required or permitted by this chapter to be filed in respect of any domestic limited liability company, registered series or foreign limited liability company if such domestic limited liability company, registered series or foreign limited liability company has neglected, refused or failed to pay an annual tax",
+     "url": "https://delcode.delaware.gov/title6/c018/sc11/index.html"
+    },
+    {
+     "say": "The bill for that $400, due by June 1, goes to the agent on record. So pay it yourself in the year you change.",
+     "quote": "The Secretary of State shall, at least 60 days prior to June 1 of each year, cause to be mailed to each domestic limited liability company and each registered series thereof and each foreign limited liability company required to comply with the provisions of this section in care of its registered agent in the State of Delaware an annual statement for the tax to be paid hereunder.",
+     "url": "https://delcode.delaware.gov/title6/c018/sc11/index.html"
+    }
+   ],
+   "close": [
+    {
+     "say": "Delaware takes nothing from an LLC that has a yearly tax unpaid.",
+     "quote": "The Secretary of State shall not accept for filing any certificate (except a certificate of resignation of a registered agent when a successor registered agent is not being appointed and certificates of amendment of certificate of division as required by § 18-217(h)(6) of this title) required or permitted by this chapter to be filed in respect of any domestic limited liability company, registered series or foreign limited liability company if such domestic limited liability company, registered series or foreign limited liability company has neglected, refused or failed to pay an annual tax",
+     "url": "https://delcode.delaware.gov/title6/c018/sc11/index.html"
+    },
+    {
+     "say": "The $400 for the year you close in has to be paid as well.",
+     "quote": "the full amount of the annual tax for the calendar year in which the certificate becomes effective is due and payable before the filing of the certificate.",
+     "url": "https://delcode.delaware.gov/title6/c018/sc11/index.html"
+    }
+   ],
+   "first": "paid"
+  },
+  "FL": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Florida wants the articles of dissolution as soon as the members have decided to close. The LLC can go on paying its debts and sharing out the rest after that.",
+     "quote": "Upon the occurrence of an event described in s. 605.0701(1)-(3), the limited liability company shall deliver for filing articles of dissolution as provided in this section.",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0605/Sections/0605.0707.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "fileFirst": true
+  },
+  "GA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "If Georgia has already shut the LLC down for a missed registration, it has to be brought back before it can be closed properly.",
+     "quote": "If an administratively dissolved entity wishes to voluntarily dissolve or terminate its existence, it will need to reinstate prior to filing for voluntary dissolution or termination.",
+     "url": "https://sos.ga.gov/page/business-division-faq"
+    }
+   ],
+   "first": "paid"
+  },
+  "HI": {
+   "switch": [],
+   "close": [
+    {
+     "say": "On Hawaii’s form you state that every debt is paid or provided for.",
+     "quote": "All debts, obligations, and liabilities of the limited liability company have been paid and discharged or adequate provision has been made therefor.",
+     "url": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "You state as well that everything left is shared out, so do both first.",
+     "quote": "All the remaining property and assets of the limited liability company, if any, have been distributed among its members in accordance with their respective rights and interests.",
+     "url": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "A newspaper notice is your choice: the form has a box for having published none.",
+     "quote": "Publication was not made.",
+     "url": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "IL": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Illinois takes its paper, the statement of termination, last, once every bill is paid and the rest is shared out.",
+     "quote": "company has been wound up, a statement of termination shall be executed in duplicate",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K35-15.htm",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "IN": {
+   "switch": [],
+   "close": [
+    {
+     "say": "In Indiana you can still take the closing back for 120 days.",
+     "quote": "A limited liability company may revoke its dissolution within one hundred twenty (120) days of its effective date.",
+     "url": "https://iga.in.gov/laws/2025/ic/titles/23#23-18-9",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Its tax accounts are closed apart from this, on INTIME, the state’s tax website, or with Form BC-100. Until then the tax department may go on sending bills.",
+     "quote": "If the tax account isn’t closed on INTIME or the BC-100 isn’t filed, DOR may continue to send bills for estimated taxes.",
+     "url": "https://www.in.gov/dor/i-am-a/business-corp/business-faq/",
+     "readOn": "2026-10-13"
+    }
+   ]
+  },
+  "KS": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Kansas shuts an LLC down once a report is more than three months late. It then has to catch up and be brought back before it can file its closing.",
+     "quote": "If the three-month delinquency interval has passed, a business will forfeit. This status indicates the business failed to file an information report on time. Once a business has forfeited, the business won’t be able to file any other document with the Secretary of State until it has submitted past due reports and has been reinstated.",
+     "url": "https://sos.ks.gov/businesses/information-reports.html"
+    }
+   ],
+   "first": "paid"
+  },
+  "KY": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Kentucky sends the form back when the day of dissolution on it is still to come.",
+     "quote": "A dissolution date that is in the future will not be accepted for filing.",
+     "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "LA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Louisiana's short way out, the affidavit, is only for an LLC that has stopped, owes nothing and has no property left. Any other goes through a longer filing.",
+     "quote": "If your corporation/company is no longer doing business, owes no debts, has no assets, and has no immovable property, it can be dissolved by Affidavit.",
+     "url": "https://www.sos.la.gov/business-services/frequently-asked-questions"
+    }
+   ],
+   "emptied": true
+  },
+  "MA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Massachusetts takes the certificate of cancellation last, once every bill is paid and the rest is shared out.",
+     "quote": "A certificate of organization of a limited liability company shall be canceled upon the dissolution and completion of the winding up of a limited liability company",
+     "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
+     "readOn": "2026-12-20"
+    }
+   ],
+   "emptied": true
+  },
+  "MD": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Maryland's form asks for the day every creditor you know of was told by registered mail, or for a statement that there are none. Send those letters first.",
+     "quote": "A statement that notice of the termination was sent by registered mail, postage prepaid, return receipt requested to all known creditors of the limited liability company and the date of the mailing, or a statement that the limited liability company has no known creditors",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=4A-909&enactments=false",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "It also names a resident agent who stays on for one year after the LLC has ended.",
+     "quote": "The name and address of a resident agent of the limited liability company who shall serve for one year after termination",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=4A-909&enactments=false",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "agentYear": true
+  },
+  "MI": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Michigan wants an LLC that has fallen behind put back in good standing before it takes the closing.",
+     "quote": "If an LLC is currently not in good standing status, in order to file a dissolution form, the LLC must first restore good standing.",
+     "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/limited-liability-co/filling-requirements-continued/dissolution",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "File the closing, and within 60 days after it ask Michigan’s Department of Treasury for a tax clearance.",
+     "quote": "A tax clearance must be requested from the Michigan Department of Treasury within 60 days of filing the dissolution.",
+     "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/limited-liability-co/filling-requirements-continued/dissolution",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "The form to ask with is 5156.",
+     "quote": "5156, Request for Tax Clearance Certificate or Tax Status Letter",
+     "url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "first": "paid"
+  },
+  "MO": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Missouri takes two papers. The first, a notice of winding up, is due as soon as possible after you decide to close, so file it before you pay anyone out.",
+     "quote": "the limited liability company shall file a notice of winding up with the secretary which discloses the dissolution of the limited liability company",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=347.137",
+     "readOn": "2026-12-25",
+     "early": true
+    },
+    {
+     "say": "The second paper, the articles of termination, goes in once the debts are paid and the rest is shared out.",
+     "quote": "When all of the remaining property and assets of a limited liability company have been applied and distributed",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=347.045",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Each of the two papers is $25.",
+     "quote": "Termination of a Limited Liability Company ............................................................................................................................................................ 25.00",
+     "url": "https://www.sos.mo.gov/CMSImages/Business/fees.pdf",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "MS": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Mississippi wants the certificate of dissolution as soon as you start closing the LLC down, not when you are done.",
+     "quote": "A certificate of dissolution must be delivered to the Office of the Secretary of State for filing upon commencement of winding-up of the limited liability company",
+     "url": "https://www.sos.ms.gov/content/documents/pol_res/llcs/1revisedLLCact.pdf",
+     "readOn": "2026-12-09"
+    }
+   ],
+   "fileFirst": true
+  },
+  "NH": {
+   "switch": [],
+   "close": [
+    {
+     "say": "New Hampshire wants a certificate from its Department of Revenue Administration before any of the LLC's money goes to its members. Ask for it first.",
+     "quote": "Before making any distributions of assets to any members and managers upon the winding up of a limited liability company, the limited liability company or any person or persons authorized to wind up the limited liability company's internal affairs shall first obtain a certificate of dissolution from the department of revenue administration",
+     "url": "https://gc.nh.gov/rsa/html/xxviii/304-c/304-c-mrg.htm",
+     "readOn": "2026-12-25",
+     "early": true
+    }
+   ],
+   "first": "paper"
+  },
+  "NJ": {
+   "switch": [],
+   "close": [
+    {
+     "say": "New Jersey takes the filing only while your yearly reports and taxes are in order.",
+     "quote": "Be aware that in order to file, your business must be in good legal standing with the State (that is, not revoked or voided for noncompliance with State annual reporting or tax laws).",
+     "url": "https://www.nj.gov/treasury/revenue/business-end.shtml"
+    },
+    {
+     "say": "It asks an LLC for no tax clearance certificate.",
+     "quote": "Limited Liability Companies (Domestic and Foreign) | Method | Tax Clearance Certificate Required? | Special Eligibility Rules forThis Method? | Governing Statute (Be sure to review the law before filing.) | On-line Filing Link | Dissolve/Terminate | No",
+     "url": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "first": "paid"
+  },
+  "NM": {
+   "switch": [],
+   "close": [
+    {
+     "say": "With a New Mexico tax account, send in every return up to the closing day first, even for a period without sales.",
+     "quote": "Tax filings must be up to date prior to closing a business. To avoid non-filing penalties, submit a paper return or e-file on the Taxpayer Access Point (TAP) for every reporting period up to the closing date",
+     "url": "https://www.tax.newmexico.gov/businesses/close-my-business/"
+    }
+   ]
+  },
+  "NV": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Nevada wants the articles of dissolution as soon as you have decided to close.",
+     "quote": "as soon as practicable after the determination that a limited-liability company should be dissolved, articles of dissolution must be prepared and signed",
+     "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "The bills and the sharing out can follow after that.",
+     "quote": "to collect and discharge its obligations, to dispose of and convey its property, to distribute its money and other property among the members, after paying or adequately providing for the payment of its liabilities and obligations",
+     "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "fileFirst": true
+  },
+  "NY": {
+   "switch": [],
+   "close": [
+    {
+     "say": "New York wants the articles of dissolution within 90 days after the members decide to close, so do not leave them until the last bill is paid.",
+     "quote": "Within ninety days following the dissolution and the commencement of winding up of the limited liability company",
+     "url": "https://www.nysenate.gov/legislation/laws/LLC/705",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Its tax department's written consent, which a corporation needs, is not needed for an LLC.",
+     "quote": "Written consent from the NYS Tax Department is not required for Limited Liability Companies.",
+     "url": "https://www.tax.ny.gov/bus/doingbus/tr125.htm",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "fileFirst": true
+  },
+  "OH": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Ohio takes one paper. Publishing a notice to creditors is your choice.",
+     "quote": "A dissolved limited liability company may publish notice of its dissolution",
+     "url": "https://www.ohiosos.gov/assets/616.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "It files nothing with a Social Security or tax number on it, so leave both off.",
+     "quote": "Our office cannot file or record a document which contains a Social Security number or tax identification number.",
+     "url": "https://www.ohiosos.gov/assets/616.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "OR": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Oregon's form asks for the day the LLC dissolved, and that day cannot be in the future.",
+     "quote": "A date is required and cannot be a future date, but it can be today’s date.",
+     "url": "https://sos.oregon.gov/business/register/pages/articles-of-amendment-dissolution-form-instructions-limited-liability-company.aspx",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "PA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Pennsylvania wants two clearance certificates with it, one from its Department of Revenue and one from Labor and Industry. Both show that the taxes are paid, so ask for them first.",
+     "quote": "clearance certificates from the Department of Revenue and the Department of Labor and Industry, evidencing the payment by the association of all taxes and charges due the Commonwealth required by law, must be delivered to the department for filing",
+     "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/15/00.001.039.000..HTM"
+    }
+   ],
+   "first": "paper"
+  },
+  "RI": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Rhode Island wants the final returns in, its own and the IRS’s, the other tax accounts closed and everything paid. Ask its tax office to confirm that at tax.collections@tax.ri.gov.",
+     "quote": "You must file Final Return Forms with the RI Division of Taxation and IRS and confirm that all other tax accounts have been closed and your tax obligations paid in full.",
+     "url": "https://docs.sos.ri.gov/documents/BusinessServices/ClosingARIBusinessChecklist.pdf"
+    },
+    {
+     "say": "Once the filing is in, the LLC can no longer cash a check, sell anything or close its bank account.",
+     "quote": "Once a dissolution document is successfully filed, an entity legally ceases to exist and can no longer conduct any activity, including closing out bank accounts, making business decisions, and selling property. It is recommended that filing a dissolution document be the last step in the closure process.",
+     "url": "https://docs.sos.ri.gov/documents/BusinessServices/ClosingARIBusinessChecklist.pdf"
+    }
+   ],
+   "fileLast": true,
+   "first": "paid"
+  },
+  "SC": {
+   "switch": [],
+   "close": [
+    {
+     "say": "South Carolina takes the articles of termination last, once every bill is paid and the rest is shared out.",
+     "quote": "At any time after dissolution and winding up, a limited liability company may terminate its existence by filing with the Secretary of State articles of termination",
+     "url": "https://www.scstatehouse.gov/code/t33c044",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "SD": {
+   "switch": [],
+   "close": [
+    {
+     "say": "South Dakota takes the articles of termination last, once every bill is paid and the rest is shared out.",
+     "quote": "At any time after dissolution and winding up, a limited liability company may terminate its existence by filing with the secretary of state articles of termination",
+     "url": "https://www.sdlegislature.gov/api/Statutes/47-34A-805.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "TN": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Tennessee wants a tax clearance certificate with it. File the last franchise and excise tax return with \"final return\" ticked, and its Department of Revenue issues it once the tax is paid.",
+     "quote": "Once all tax liabilities are satisfied, a tax clearance certificate is issued by the Department of Revenue. For taxpayers registered with the Tennessee Secretary of State, the tax clearance certificate must be submitted to the secretary.",
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057956112-F-E-15-Inactive-Business-Final-Return-and-Closing-Your-Account"
+    }
+   ],
+   "first": "paper"
+  },
+  "TX": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Texas wants a tax certificate with it. File every open franchise tax and information report and any final franchise tax report, pay what is due, then ask the Comptroller, its tax office, for the certificate, online by Webfile or on Form 05-359.",
+     "quote": "Submit the following items to the SOS: Form 05-305, Certificate of Account Status to Terminate Texas Registration; SOS termination forms; and SOS filing fees.",
+     "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php"
+    },
+    {
+     "say": "It is good until December 31 of the year it is issued in.",
+     "quote": "The certificate is valid through Dec. 31 of the year issued.",
+     "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php"
+    }
+   ],
+   "first": "paper"
+  },
+  "VA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Virginia files nothing for an LLC that still owes its yearly fee or a penalty, so pay those first.",
+     "quote": "until all fees, fines, penalties, and interest assessed, imposed, charged, or to be collected by the Commission pursuant to this chapter or Title 12.1 have been paid by or on behalf of such limited liability company",
+     "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/",
+     "readOn": "2026-11-30"
+    },
+    {
+     "say": "If Virginia’s certificate is in effect by the day the yearly fee is due, that year’s fee is not owed. So send the form well before that day.",
+     "quote": "shall not be required to pay the annual registration fee assessed against it pursuant to subsection B in any year if (i) the Commission issues or files any of the following types of certificate or instrument and (ii) the certificate or instrument is effective on or before the annual registration fee due date",
+     "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/",
+     "readOn": "2026-11-30"
+    }
+   ],
+   "first": "paid"
+  },
+  "VT": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Vermont takes the articles of termination last, once every bill is paid and the rest is shared out.",
+     "quote": "At any time after dissolution and winding up, a limited liability company may terminate its existence by filing with the Secretary of State articles of termination",
+     "url": "https://legislature.vermont.gov/statutes/section/11/025/04105",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "WA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "In Washington you can still take the closing back for 120 days. After that it is final.",
+     "quote": "120 days after this submission is successfully filed, the business entity is no longer eligible for reinstatement or revocation and is considered permanently dissolved.",
+     "url": "https://www.sos.wa.gov/corporations-charities/business-entities/online-filing-instructions/close-llc-pllc-lp-llp-lllp-online",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Its tax account is closed apart from this: the last excise tax return is due by the 25th of the month after the one the business closes in.",
+     "quote": "Complete an excise tax return and pay all outstanding taxes by the 25th of the following month.",
+     "url": "https://dor.wa.gov/manage-business/close-business/close-my-account",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "WI": {
+   "switch": [],
+   "close": [
+    {
+     "say": "If the LLC collects Wisconsin sales tax, the last return for it is due within 30 days of the closing day.",
+     "quote": "File final sales and use tax returns within 30 days of the closure date",
+     "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-closebus.aspx",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "WV": {
+   "switch": [],
+   "close": [
+    {
+     "say": "The LLC stays liable for its taxes and penalties until West Virginia sends a certificate of termination. Keep the registered agent until you hold that paper.",
+     "quote": "You remain liable for all taxes, assessments, fines, penalties and interest until you receive a certificate of termination from the Secretary of State.",
+     "url": "https://sos.wv.gov/sites/default/files/2026-08/lld-1.pdf",
+     "readOn": "2026-11-30"
+    }
+   ]
+  },
+  "WY": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Wyoming takes the closing only from an LLC that is active and in good standing, so file and pay a late yearly report first.",
+     "quote": "The business entity is active and in good standing with this office.",
+     "url": "https://sos.wyo.gov/forms/business/llc/llc-articlesdissolution.pdf",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "first": "paid"
+  },
+  "NE": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Nebraska wants the closing announced in a legal newspaper three weeks in a row, with a request for anyone the LLC owes to come forward. Do that before you take money out. The newspaper sets its own price.",
+     "quote": "A dissolved limited liability company shall publish notice of its dissolution and request persons having claims against the company to present them in accordance with the notice.",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-150",
+     "readOn": "2026-12-25",
+     "early": true
+    },
+    {
+     "say": "The newspaper’s proof is filed with Nebraska too.",
+     "quote": "Proof of publication of any of the notices shall be filed in the office of the Secretary of State.",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-193",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Online each of the two filings is $25.",
+     "quote": "Affidavit/Proof of Publication | $30 (In-Office) / $25 (Online)",
+     "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "NC": {
+   "switch": [],
+   "close": [
+    {
+     "say": "North Carolina wants the articles of dissolution as soon as the members have decided to close.",
+     "quote": "Upon dissolution of an LLC, the LLC shall deliver articles of dissolution to the Secretary of State for filing.",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_57D/Article_6.html",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "The bills and the sharing out can follow after that.",
+     "quote": "The person or persons charged with winding up the LLC shall collect the LLC's assets, dispose of the LLC's properties that will not be distributed in kind, discharge or make provision for discharging the LLC's liabilities, and distribute the LLC's remaining assets",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_57D/Article_6.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "fileFirst": true
+  },
+  "MT": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Montana takes the articles of termination last, once every bill is paid and the rest is shared out.",
+     "quote": "At any time after dissolution and winding up, a limited liability company may terminate its existence by filing with the secretary of state articles of termination",
+     "url": "https://archive.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "ME": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Maine cancels an LLC once every bill is paid and the rest is shared out, so its certificate goes in last.",
+     "quote": "The dissolution and the completion of winding up and liquidation of the activities and affairs of a limited liability company",
+     "url": "https://legislature.maine.gov/statutes/31/title31sec1533.html",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "OK": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Oklahoma cancels an LLC once every bill is paid and the rest is shared out, so the articles of dissolution go in last.",
+     "quote": "Upon the dissolution and the completion of winding up of a limited liability company",
+     "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os18.pdf",
+     "readOn": "2026-12-25"
+    }
+   ],
+   "emptied": true
+  },
+  "ID": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Idaho has two papers, and its law leaves both to you. A statement of dissolution says the LLC is closing.",
+     "quote": "Deliver to the secretary of state for filing a statement of dissolution stating the name of the company and that the company is dissolved",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title30/T30CH25/SECT30-25-702/",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "A statement of termination says it has ended, so that one goes in last.",
+     "quote": "Deliver to the secretary of state for filing a statement of termination stating the name of the company and that the company is terminated",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title30/T30CH25/SECT30-25-702/",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Both are free.",
+     "quote": "(42)  Statement of termination .................................. No fee",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "IA": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Iowa has two papers, and its law leaves both to you. A statement of dissolution says the LLC is closing.",
+     "quote": "Deliver to the secretary of state for filing a statement of dissolution stating the name of the limited liability company and that the company is dissolved.",
+     "url": "https://www.legis.iowa.gov/docs/code/489.702.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "A statement of termination says it has ended, so that one goes in last.",
+     "quote": "Deliver to the secretary of state for filing a statement of termination stating the name of the limited liability company and that the company is terminated.",
+     "url": "https://www.legis.iowa.gov/docs/code/489.702.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Each is $5.",
+     "quote": "**Statement of Termination - $5",
+     "url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "MN": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Minnesota has two papers, and its law leaves both to you. A statement of dissolution says the LLC is closing.",
+     "quote": "may: (i) file with the secretary of state a statement of dissolution stating the name of the company and that the company is dissolved;",
+     "url": "https://www.revisor.mn.gov/statutes/cite/322C/full",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "A statement of termination says it has ended, so that one goes in last.",
+     "quote": "file with the secretary of state a statement of termination stating the name of the company and that the company is terminated",
+     "url": "https://www.revisor.mn.gov/statutes/cite/322C/full",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "Online each is $55.",
+     "quote": "Statement of Termination for 322C $35.00 $55.00",
+     "url": "https://www.sos.mn.gov/media/1687/businessentityfees.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "ND": {
+   "switch": [],
+   "close": [
+    {
+     "say": "North Dakota has two papers, and its law leaves both to you. A notice of dissolution says the LLC is closing.",
+     "quote": "File with the secretary of state a notice of dissolution stating the name of the company and that the company is dissolved",
+     "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "The articles of dissolution and termination say it has ended, so those go in last.",
+     "quote": "File with the secretary of state articles of dissolution and termination stating the name of the company and that the company is terminated",
+     "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "The notice is $10 and the articles are $20.",
+     "quote": "Filing a notice of dissolution, ten dollars. 18. Filing a statement of revocation of voluntary dissolution proceedings, ten dollars. 19. Filing articles of dissolution and termination, twenty dollars.",
+     "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  },
+  "UT": {
+   "switch": [],
+   "close": [
+    {
+     "say": "Utah has two papers, and its law leaves both to you. A statement of dissolution says the LLC is closing.",
+     "quote": "deliver to the division for filing a statement of dissolution stating the name of the limited liability company and that the limited liability company is dissolved",
+     "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf",
+     "readOn": "2026-12-25"
+    },
+    {
+     "say": "A statement of termination says it has ended, so that one goes in last.",
+     "quote": "deliver to the division for filing a statement of termination stating the name of the limited liability company and that the limited liability company is terminated",
+     "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf",
+     "readOn": "2026-12-25"
+    }
+   ]
+  }
+ },
+ "last": {
+  "say": "The penalty for leaving Form 5472 out is $25,000.",
+  "quote": "A penalty of $25,000 will be assessed on any reporting corporation that fails to file Form 5472 when due and in the manner prescribed.",
+  "url": "https://www.irs.gov/instructions/i5472"
+ },
+ "corp": {
+  "say": "A corporation files Form 966 within 30 days of the decision to close.",
+  "quote": "File Form 966 within 30 days after the resolution or plan is adopted to dissolve the corporation or liquidate any of its stock.",
+  "url": "https://www.irs.gov/pub/irs-pdf/f966.pdf"
+ },
+ "january": [
+  {
+   "code": "CA",
+   "usd": 800,
+   "says": "Stop doing business there by December 31, 2026, and send the final return for 2026 on time. The cancellation itself may follow, up to 12 months after that return.",
+   "may": true
+  },
+  {
+   "code": "DE",
+   "usd": 400,
+   "says": "The whole tax is owed for the calendar year in which the cancellation takes effect. By December 31, 2026, that is 2026's. From January 1 it is 2027's too.",
+   "may": false
+  },
+  {
+   "code": "RI",
+   "usd": 400,
+   "says": "The minimum tax is never cut to the months the LLC was open. One still open on January 1 owes it for 2027.",
+   "may": false
+  },
+  {
+   "code": "GA",
+   "usd": 60,
+   "says": "An LLC that ends between January 1 and April 1 first has to file the registration for 2027 and pay for it. One formed in that same year does not.",
+   "may": false
+  }
+ ]
+}

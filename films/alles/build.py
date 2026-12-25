@@ -11,7 +11,7 @@ nm=lambda c:ES.get(c,D[c]['name'])
 R=lambda L:[[nm(c),usd(Y[c])] for c in L]
 X=dict(
  t1=dict(tier=0,on=T1,kick='Tasas del estado, primer año',head='$900 o más',rows=R(T1),note='Los informes de cada dos años cuentan a la mitad.',noteAt=3.0),
- t2=dict(tier=1,on=T2,kick='Tasas del estado, primer año',head='De $500 a $610',rows=R(T2)),
+ t2=dict(tier=1,on=T2,kick='Tasas del estado, primer año',head='De $500 a $700',rows=R(T2)),
  t3=dict(tier=2,on=T3,kick='Tasas del estado, primer año',head='De $300 a $400',rows=R(T3)),
  t4=dict(tier=3,on=T4,kick='Tasas del estado, primer año',head='De $200 a $270',rows=R(T4)),
  t5=dict(tier=4,on=T5,kick='Tasas del estado, primer año',head='De $100 a $195',rows=R(T5)),

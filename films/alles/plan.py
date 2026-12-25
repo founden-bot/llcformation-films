@@ -10,15 +10,15 @@ T1,T2,T3,T4,T5,T6=tier(900,2000),tier(500,900),tier(300,500),tier(200,300),tier(
 assert [len(x) for x in (T1,T2,T3,T4,T5,T6)]==[2,4,4,11,16,12] and sum(map(len,(T1,T2,T3,T4,T5,T6)))==49
 FREE=sorted([c for c in D if yr(c)==0],key=lambda c:D[c]['name']); assert len(FREE)==10 and all(D[c]['row']['complete'] for c in FREE)
 u=lambda c:usd(Y[c])
-assert (T1,T2,T3)==(['MA','CA'],['RI','TN','NV','DE'],['MD','NC','AK','TX']) and T6[-4:]==['AZ','MS','MO','NM'] and all(Y[c]==50 and yr(c)==0 for c in T6[-4:])
-assert (u('RI'),u('TN'),u('WA'),u('MA'))==('$608.50','$600','$270','$1,040') and u('AK')==u('TX')=='$300' and (u('IL'),u('AL'))==('$225','$236') and u('CO')==u('MI')=='$75' and u('KY')==u('MT')=='$55' and yr('OH')==0
+assert (T1,T2,T3)==(['MA','CA'],['TN','RI','NV','DE'],['MD','NC','AK','TX']) and T6[-4:]==['AZ','MS','MO','NM'] and all(Y[c]==50 and yr(c)==0 for c in T6[-4:])
+assert (u('RI'),u('TN'),u('WA'),u('MA'))==('$608.50','$700','$270','$1,040') and u('AK')==u('TX')=='$300' and (u('IL'),u('AL'))==('$225','$236') and u('CO')==u('MI')=='$75' and u('KY')==u('MT')=='$55' and yr('OH')==0
 def m(n):
     a,b=int(n),round((n-int(n))*100); return f"[{usd(n)}|{a if a!=1000 else 'mil'} dólares{f' con {b}' if b else ''}]"
 v=lambda c:m(Y[c])
 SEGS=[
 ('hook',f"¿Cuánto cuesta una LLC en cada estado? Entre {m(min(Y[c] for c in FULL))} y {m(max(Y[c] for c in FULL))} el primer año. Leímos las tasas en las páginas de cada estado y sumamos todo lo que el estado cobra: el registro, los informes, y los impuestos que se pagan aunque no ganes nada. Estos son los 50 estados y el Distrito de Columbia, del más caro al más barato."),
 ('t1',f"Massachusetts es el más caro: {v('MA')} el primer año. Son {m(one('MA'))} para formarla, y {m(yr('MA'))} por su informe anual. Le sigue California, con {v('CA')}, porque allí toda LLC debe un impuesto de {m(800)}, gane lo que gane."),
-('t2',f"Después hay cuatro estados entre {m(500)} y {m(610)}. Rhode Island, {v('RI')}. Tennessee, {v('TN')}. Nevada, {v('NV')}. Y Delaware, {v('DE')}. Delaware es la sorpresa. Formar la LLC cuesta solo {m(one('DE'))}, pero su impuesto de {m(yr('DE'))} vuelve cada año."),
+('t2',f"Después hay cuatro estados entre {m(500)} y {m(700)}. Tennessee, {v('TN')}. Rhode Island, {v('RI')}. Nevada, {v('NV')}. Y Delaware, {v('DE')}. Delaware es la sorpresa. Formar la LLC cuesta solo {m(one('DE'))}, pero su impuesto de {m(yr('DE'))} vuelve cada año."),
 ('t3',f"Maryland cuesta {v('MD')}. Carolina del Norte, {v('NC')}. Alaska y Texas, {v('TX')}. En Texas, eso es todo lo que el estado cobra a la mayoría. Con menos de [$2,650,000|dos millones seiscientos cincuenta mil dólares] de ingresos no se paga impuesto de franquicia."),
 ('t4',f"Otros once están entre {m(200)} y {m(270)}. Entre ellos, Washington, con {v('WA')}, Florida, con {v('FL')}, Alabama, con {v('AL')}, e Illinois, con {v('IL')}."),
 ('t5',f"Dieciséis están entre {m(100)} y {m(200)}. Georgia cuesta {v('GA')}. Wyoming, {v('WY')}. Virginia, {v('VA')}. Y Pensilvania, {v('PA')}."),
