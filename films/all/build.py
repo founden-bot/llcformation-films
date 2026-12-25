@@ -9,8 +9,8 @@ def srt(ts): h=int(ts//3600);m=int(ts%3600//60);s=ts%60; return f"{h:02}:{m:02}:
 nm=lambda c:'Washington, D.C.' if c=='DC' else D[c]['name']
 R=lambda L:[[nm(c),usd(Y[c])] for c in L]
 X=dict(
- t1=dict(tier=0,on=T1,kick='LLC state fees, first year',head='$900 and up',rows=R(T1),note='Reports due every two years are counted at half.',noteAt=3.0),
- t2=dict(tier=1,on=T2,kick='LLC state fees, first year',head='$500 to $700',rows=R(T2)),
+ t1=dict(tier=0,on=T1,kick='LLC state fees, first year',head='$600 and up',rows=R(T1),note='Reports due every two years are counted at half.',noteAt=3.0),
+ t2=dict(tier=1,on=T2,kick='LLC state fees, first year',head='$500 to $575',rows=R(T2),note='California: if the LLC starts in 2027. After that, $810 a year.',noteAt=1e9),
  t3=dict(tier=2,on=T3,kick='LLC state fees, first year',head='$300 to $400',rows=R(T3)),
  t4=dict(tier=3,on=T4,kick='LLC state fees, first year',head='$200 to $270',rows=R(T4)),
  t5=dict(tier=4,on=T5,kick='LLC state fees, first year',head='$100 to $195',rows=R(T5)),
@@ -24,9 +24,10 @@ def film():
         sp=spoken(text);d=secs(f"{T}/audio/ALL-{k}.mp3");at=lambda w:round(.3+d*sp.index(w)/len(sp),2)
         s=dict(k=k,start=round(t0,3),dur=d,**X.get(k,{}))
         if k=='hook': s['m1']=at('Between')
+        if k=='t2': s['noteAt']=at('And California')
         if k=='agent': s['m1']=at('The lowest price')
         if k=='end': s['m1']=at('It is at')
-        if k=='trap': s['cards']=[dict(at=at('If you form'),k='Formed in Wyoming, run from California',r=[['Wyoming, first year',usd(Y['WY'])],['Register in California','$70'],['California LLC tax','$800','a year']]),dict(at=at('So for most'),k='For most people',t='The right state is the one you live in'),dict(at=at('If you live outside'),k='Living outside the US, no office or staff there',t='You can pick any state')]
+        if k=='trap': s['cards']=[dict(at=at('If you form'),k='Formed in Wyoming, run from California',r=[['Wyoming, first year',usd(Y['WY'])],['Register in California','$70'],['California LLC tax, first year','$400'],['Each year after that','$800']]),dict(at=at('So for most'),k='For most people',t='The right state is the one you live in'),dict(at=at('If you live outside'),k='Living outside the US, no office or staff there',t='You can pick any state')]
         S.append(s);cap=re.sub(r'\[([^|\]]*)\|[^\]]*\]',r'\1',text);lines=[];cur=''
         for w in cap.split(' '):
             if len(cur)+len(w)>78 or (len(cur)>34 and re.search(r'[.?:]$',cur)): lines.append(cur);cur=w

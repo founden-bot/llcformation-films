@@ -17,6 +17,7 @@ def segs(c):
     every2=any((l['fee'] or {}).get('frequency')=='biennial' and not l['excluded'] and l['usd'] for l in s['cost']['lines'])
     after=f"and {usd(yr)} a year after that" if yr else "and no yearly state fee after that"
     hook=f"How much does an LLC cost in {n}? {usd(y1)} in the first year, {after}. Here is where it goes." if full else f"How much does an LLC cost in {n}? At least {usd(y1)} in the first year, plus a newspaper notice the state requires. Here is where it goes."
+    hook=w.get('hook',hook); assert usd(y1) in hook and (not yr or not full or usd(yr) in hook),c
     f=w['f']
     if yr: tot=f"So that is {usd(one)} to form it, and {usd(yr)} for every year you keep it{', with the two-year report counted at half' if every2 else ''}: {usd(y1)} for the first year."
     else: tot=f"So the state's part is {usd(one)}, once."

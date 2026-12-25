@@ -10,8 +10,8 @@ ES=dict(DC='Washington, D.C.',HI='Hawái',LA='Luisiana',MO='Misuri',MS='Misisipi
 nm=lambda c:ES.get(c,D[c]['name'])
 R=lambda L:[[nm(c),usd(Y[c])] for c in L]
 X=dict(
- t1=dict(tier=0,on=T1,kick='Tasas del estado, primer año',head='$900 o más',rows=R(T1),note='Los informes de cada dos años cuentan a la mitad.',noteAt=3.0),
- t2=dict(tier=1,on=T2,kick='Tasas del estado, primer año',head='De $500 a $700',rows=R(T2)),
+ t1=dict(tier=0,on=T1,kick='Tasas del estado, primer año',head='$600 o más',rows=R(T1),note='Los informes de cada dos años cuentan a la mitad.',noteAt=3.0),
+ t2=dict(tier=1,on=T2,kick='Tasas del estado, primer año',head='De $500 a $575',rows=R(T2),note='California: si la LLC empieza en 2027. Después, $810 al año.',noteAt=1e9),
  t3=dict(tier=2,on=T3,kick='Tasas del estado, primer año',head='De $300 a $400',rows=R(T3)),
  t4=dict(tier=3,on=T4,kick='Tasas del estado, primer año',head='De $200 a $270',rows=R(T4)),
  t5=dict(tier=4,on=T5,kick='Tasas del estado, primer año',head='De $100 a $195',rows=R(T5)),
@@ -25,9 +25,10 @@ def film():
         sp=spoken(text);d=secs(f"{T}/audio/ALL-{k}.mp3");at=lambda w:round(.3+d*sp.index(w)/len(sp),2)
         s=dict(k=k,start=round(t0,3),dur=d,**X.get(k,{}))
         if k=='hook': s['m1']=at('Entre')
+        if k=='t2': s['noteAt']=at('Y California')
         if k=='agent': s['m1']=at('El precio más bajo')
         if k=='end': s['m1']=at('Está en')
-        if k=='trap': s['cards']=[dict(at=.5,k='Vives fuera, sin oficina ni empleados allí',t='Puedes elegir cualquier estado'),dict(at=at('Pero si trabajas'),k='Trabajas desde un estado',t='Casi siempre te conviene ese'),dict(at=at('Si formas'),k='Formada en Wyoming, llevada desde California',r=[['Wyoming, primer año',usd(Y['WY'])],['Registro en California','$70'],['Impuesto de California','$800','al año']])]
+        if k=='trap': s['cards']=[dict(at=.5,k='Vives fuera, sin oficina ni empleados allí',t='Puedes elegir cualquier estado'),dict(at=at('Pero si trabajas'),k='Trabajas desde un estado',t='Casi siempre te conviene ese'),dict(at=at('Si formas'),k='Formada en Wyoming, llevada desde California',r=[['Wyoming, primer año',usd(Y['WY'])],['Registro en California','$70'],['Impuesto de California, año 1','$400'],['Cada año después','$800']])]
         S.append(s);cap=re.sub(r'\[([^|\]]*)\|[^\]]*\]',r'\1',text);lines=[];cur=''
         for w in cap.split(' '):
             if len(cur)+len(w)>78 or (len(cur)>34 and re.search(r'[.?:]$',cur)): lines.append(cur);cur=w

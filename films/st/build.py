@@ -62,16 +62,21 @@ def film(c):
     if (yq.get('quote') or (yq.get('usd') and yq.get('url'))) and (c,'y') not in NONE: q['y']=quoteof(c,'y',yq,w['yl'])
     q['f']['read']=day(ff.get('readOn') or s['readOn'])
     if 'y' in q: q['y']['read']=day(yq.get('readOn') or s['readOn'])
+    fy=(L.get('tax') or {}).get('firstYear')
+    if fy and y1-s['cost']['oneTime']<yr:
+        t="the annual tax to this state in the amount of four hundred dollars ($400) for its first taxable year."; assert t in fy['quote'],c
+        q['y']['text']=clean(L['tax']['quote']); q['t']=dict(head='The law, for 2027 to 2029',text='… '+t,host=HOST(fy['url']),read=day(fy['readOn']))
     for a in q.values(): a['size']=46 if len(a['text'])<60 else 40 if len(a['text'])<110 else 34
     x=None
     if w.get('xl'): xf=lines.get('before') or lines.get('initial'); x=dict(l=w['xl'],v=usd(xf['usd']))
     main=dict(l=w['fl'],v=usd(ff['usd']))
     rows=dict(f=x if before else main,x=(main if before else x),y=dict(l=w['yl'],v=usd(yr) if yr else '$0',per='a year' if yr else ''))
+    if 't' in q: rows['y1']=dict(l=w['y1l'],v=usd(y1-s['cost']['oneTime']))
     lo,hi=rank(c);full=s['row']['complete']
     head=(f"Among the four cheapest" if lo==0 else "The most expensive state" if hi==0 else f"{lo if lo>1 else 'One'} cost{'s' if lo==1 else ''} less, {hi if hi>1 else 'one'} cost{'s' if hi==1 else ''} more") if full else "The newspaper comes on top"
     bars=sorted(((x,Y[x]) for x in (FULL if full else FULL+[c])),key=lambda z:(z[1],D[z[0]]['name']))
     n=name(s);ti='An LLC in<br>'+n.replace(' ','&nbsp;')
-    F=dict(code=c,map=s['name'],name='D.C.' if c=='DC' else n,short=short(s),title=ti,h1=132 if len(n)<12 else 116,y1=y1,yr=yr,atLeast=not full,agent=s['agent']['usd'],afterX=640 if len(usd(y1))<5 else 760 if len(usd(y1))<7 else 860,rows=rows,q=q,kh=w['kh'],ks=w['ks'],bars=bars,rankHead=head,read=day(max([s['readOn']]+[l.get('readOn') or '' for l in lines.values()])),segs=S,total=round(t0,3))
+    F=dict(code=c,map=s['name'],name='D.C.' if c=='DC' else n,short=short(s),title=ti,h1=132 if len(n)<12 else 116,y1=y1,yr=yr,atLeast=not full,agent=s['agent']['usd'],afterX=640 if len(usd(y1))<5 else 760 if len(usd(y1))<7 else 860,rows=rows,q=q,kh=w['kh'],ks=w['ks'],bars=bars,rankHead=head,read=day(max([s['readOn']]+[l.get('readOn') or '' for l in lines.values()]+([fy['readOn']] if 't' in q else []))),segs=S,total=round(t0,3))
     if not full: F['afterX']=960
     json.dump(F,open(f"{T}/films/{c}.json",'w'))
     base=f"llcformation-llc-cost-{s['slug']}"
